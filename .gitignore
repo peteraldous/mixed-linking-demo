@@ -1,0 +1,6 @@
+.*.sw?
+*~
+*.o
+*.so
+mixed
+lib
